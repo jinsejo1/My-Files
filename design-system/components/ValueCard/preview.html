@@ -1,0 +1,44 @@
+<!-- @dsCard group="Cards" height=360 width=1000 subtitle="Solid ink-900 card, title, rule, arrow statements" -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; font-family: var(--font-sans); background: var(--surface-050); padding: 32px; }
+  .m-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .m-card {
+    background: var(--ink-900);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+  }
+  .m-title { margin: 0; font: 600 16px/22px var(--font-sans); color: var(--on-dark); }
+  .m-rule { height: 1px; background: rgba(255,255,255,.22); margin: 16px 0; border: 0; }
+  .m-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+  .m-item { display: flex; gap: 4px; font: 400 16px/23px var(--font-sans); color: var(--ink-300); }
+  .m-item b { color: var(--green-400); font-weight: 400; }
+</style>
+</head>
+<body>
+  <div class="m-grid">
+    <div class="m-card">
+      <p class="m-title">Belonging</p>
+      <hr class="m-rule">
+      <ul class="m-list">
+        <li class="m-item"><b>&#8594;</b> We create a respectful culture where everyone feels included.</li>
+        <li class="m-item"><b>&#8594;</b> We hire for judgement and grow people into the work.</li>
+      </ul>
+    </div>
+    <div class="m-card">
+      <p class="m-title">Execution</p>
+      <hr class="m-rule">
+      <ul class="m-list">
+        <li class="m-item"><b>&#8594;</b> We move ideas into action through intelligent systems.</li>
+        <li class="m-item"><b>&#8594;</b> We measure the outcome, not the effort.</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

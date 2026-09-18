@@ -1,0 +1,55 @@
+<!-- @dsCard group="Actions" height=300 width=900 subtitle="Pill buttons, two sizes, on light and dark" -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; font-family: var(--font-sans); background: var(--surface-000); }
+  .m-row { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; padding: 28px 32px; }
+  .m-row--dark { background: var(--ink-900); }
+
+  .m-btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    border: 0; cursor: pointer;
+    border-radius: var(--radius-pill);
+    font: 500 14px/20px var(--font-sans);
+    padding: 12px 28px;
+    background: var(--ink-600);
+    color: var(--on-brand);
+  }
+  .m-btn--lg { font-size: 16px; line-height: 24px; padding: 18px 32px; }
+  .m-btn--ghost {
+    background: transparent;
+    color: var(--ink-600);
+    box-shadow: inset 0 0 0 1.5px var(--ink-600);
+  }
+  .m-btn--on-dark { background: var(--green-400); color: var(--ink-900); }
+  .m-btn--ghost-on-dark {
+    background: transparent; color: var(--on-dark);
+    box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.55);
+  }
+  .m-btn:focus-visible { outline: 3px solid var(--emerald-500); outline-offset: 3px; }
+  .m-arrow { font-size: 1.05em; line-height: 1; }
+  .m-note { font: 400 13px/18px var(--font-sans); color: var(--ink-400); padding: 0 32px 8px; margin: 0; }
+  .m-note--dark { color: var(--ink-300); }
+</style>
+</head>
+<body>
+  <div class="m-row">
+    <button class="m-btn">Contact Us</button>
+    <button class="m-btn m-btn--lg">Start a Conversation <span class="m-arrow">&#8594;</span></button>
+    <button class="m-btn m-btn--ghost">View Services</button>
+  </div>
+  <p class="m-note">On light: primary is flat ink-600, secondary is a 1.5px ink-600 outline.</p>
+  <div class="m-row m-row--dark">
+    <button class="m-btn m-btn--on-dark">Start a Conversation <span class="m-arrow">&#8594;</span></button>
+    <button class="m-btn m-btn--ghost-on-dark">Read the Report</button>
+  </div>
+  <div class="m-row m-row--dark" style="padding-top:0">
+    <p class="m-note m-note--dark" style="padding:0 0 8px">On dark: primary is green-400 with ink-900 text at 9.7:1. Never white-on-green.</p>
+  </div>
+</body>
+</html>
