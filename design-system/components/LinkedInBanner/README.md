@@ -30,6 +30,8 @@ Note that the panel sits outside LinkedIn's mobile crop, so on a phone the objec
 
 The canvas is fixed at 1584x396. Content sits at `space-10` from the left and top edges; the logo is 196px wide at the top-left. In the object variant the copy block starts at x=430 and runs 700px wide so it clears both the avatar and the panel; in the other two it starts at x=470 and the headline goes up a step to `banner` size.
 
+The eyebrow runs at 18px with a 44px rule rather than the `label` style's 14px and `space-6`. A banner is viewed at a distance and scaled down in LinkedIn's own layout, so the eyebrow is sized up to survive both. Keep `label`'s weight, tracking and capitals — only the size changes, and only here.
+
 ## Safe zones
 
 Measured off a live LinkedIn profile at desktop width:
