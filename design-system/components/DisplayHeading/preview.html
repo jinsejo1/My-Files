@@ -1,0 +1,39 @@
+<!-- @dsCard group="Foundations" height=560 width=900 subtitle="The two-tone hero: first line ink, second line accent" -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; font-family: var(--font-sans); background: var(--surface-000); }
+  .m-band { padding: 32px; }
+  .m-band--dark { background: var(--ink-900); }
+  .m-h1 { margin: 0; font: 500 64px/68px var(--font-sans); letter-spacing: -0.01em; color: var(--ink-600); }
+  .m-h1 .m-accent { color: var(--emerald-500); }
+  .m-h1 .m-quiet { color: var(--ink-500); }
+  .m-h1--dark { color: var(--on-dark); }
+  .m-h1--dark .m-accent { color: var(--green-400); }
+  .m-lead { margin: 24px 0 0; font: 400 24px/27px var(--font-sans); color: var(--ink-400); max-width: 640px; }
+  .m-lead--dark { color: var(--ink-300); }
+  .m-caption { font: 500 13px/18px var(--font-sans); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-400); margin: 0 0 14px; }
+  .m-caption--dark { color: var(--ink-300); }
+</style>
+</head>
+<body>
+  <div class="m-band">
+    <p class="m-caption">Loud — emerald-500 second line</p>
+    <p class="m-h1">We Turn AI Ambition<br><span class="m-accent">into Real Impact.</span></p>
+    <p class="m-lead">Myridius is shaping the future of engineering and enterprise execution in an AI-native world.</p>
+  </div>
+  <div class="m-band" style="background: var(--surface-050)">
+    <p class="m-caption">Quiet — ink-500 second line, for a page that is not the hero</p>
+    <p class="m-h1">Bringing genius together to<br><span class="m-quiet">turn ambition into impact</span></p>
+  </div>
+  <div class="m-band m-band--dark">
+    <p class="m-caption m-caption--dark">On dark — green-400 second line</p>
+    <p class="m-h1 m-h1--dark">Let's turn bold ambitions<br><span class="m-accent">into measurable impact.</span></p>
+  </div>
+</body>
+</html>

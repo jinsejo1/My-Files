@@ -1,0 +1,43 @@
+<!-- @dsCard group="Foundations" height=240 width=900 subtitle="Rule plus capitals — the marker above every section heading" -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; font-family: var(--font-sans); }
+  .m-band { padding: 32px; }
+  .m-band--light { background: var(--surface-000); }
+  .m-band--soft { background: var(--surface-050); }
+  .m-band--dark { background: var(--ink-900); }
+
+  .m-eyebrow {
+    display: flex; align-items: center; gap: 8px;
+    font: 600 14px/20px var(--font-sans);
+    letter-spacing: 0.12em;
+    margin: 0 0 8px;
+  }
+  .m-eyebrow .m-rule { display: block; width: 32px; height: 2px; }
+  .m-eyebrow--light { color: var(--emerald-700); }
+  .m-eyebrow--light .m-rule { background: var(--emerald-500); }
+  .m-eyebrow--dark { color: var(--green-400); }
+  .m-eyebrow--dark .m-rule { background: var(--green-400); }
+
+  .m-h { margin: 0; font: 500 48px/54px var(--font-sans); letter-spacing: -0.01em; }
+  .m-h--light { color: var(--ink-600); }
+  .m-h--dark { color: var(--on-dark); }
+</style>
+</head>
+<body>
+  <div class="m-band m-band--light">
+    <p class="m-eyebrow m-eyebrow--light"><span class="m-rule"></span>WHAT GUIDES US</p>
+    <p class="m-h m-h--light">Bringing genius together</p>
+  </div>
+  <div class="m-band m-band--dark">
+    <p class="m-eyebrow m-eyebrow--dark"><span class="m-rule"></span>WHERE WE DRIVE IMPACT</p>
+    <p class="m-h m-h--dark">Built for Business, People and Systems Impact</p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!-- @dsCard group="Cards" height=460 width=1000 subtitle="Photograph, teal duotone wash, title at the foot" -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; font-family: var(--font-sans); background: var(--ink-900); padding: 32px; }
+  .m-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .m-card {
+    position: relative;
+    aspect-ratio: 3 / 4;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    isolation: isolate;
+  }
+  /* stand-in for a desaturated photograph — replace with the real image */
+  .m-photo {
+    position: absolute; inset: 0;
+    background:
+      repeating-linear-gradient(118deg, rgba(255,255,255,.05) 0 3px, transparent 3px 9px),
+      linear-gradient(168deg, #8f9698 0%, #5d6668 46%, #3a4244 100%);
+  }
+  .m-card--b .m-photo { background: repeating-linear-gradient(72deg, rgba(255,255,255,.05) 0 3px, transparent 3px 11px), linear-gradient(196deg, #9aa0a1 0%, #646c6e 52%, #343c3e 100%); }
+  .m-card--c .m-photo { background: repeating-linear-gradient(96deg, rgba(255,255,255,.06) 0 2px, transparent 2px 7px), linear-gradient(150deg, #737b7d 0%, #454e50 58%, #232a2c 100%); }
+  .m-wash { position: absolute; inset: 0; background: var(--overlay-duotone); }
+  .m-foot {
+    position: absolute; inset: auto 0 0 0;
+    padding: 24px;
+    background: linear-gradient(to top, rgba(12,34,38,.78) 0%, transparent 100%);
+  }
+  .m-title { margin: 0; font: 600 24px/30px var(--font-sans); color: var(--on-dark); }
+  .m-note { margin: 24px 0 0; font: 400 16px/23px var(--font-sans); color: var(--ink-300); }
+</style>
+</head>
+<body>
+  <div class="m-grid">
+    <div class="m-card">
+      <div class="m-photo"></div><div class="m-wash"></div>
+      <div class="m-foot"><p class="m-title">Business Impact</p></div>
+    </div>
+    <div class="m-card m-card--b">
+      <div class="m-photo"></div><div class="m-wash"></div>
+      <div class="m-foot"><p class="m-title">People Impact</p></div>
+    </div>
+    <div class="m-card m-card--c">
+      <div class="m-photo"></div><div class="m-wash"></div>
+      <div class="m-foot"><p class="m-title">Systems Impact</p></div>
+    </div>
+  </div>
+  <p class="m-note">The three grey fields stand in for photographs. Swap each for a desaturated image and keep the overlay-duotone wash above it.</p>
+</body>
+</html>
