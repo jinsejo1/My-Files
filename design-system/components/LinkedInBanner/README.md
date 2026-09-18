@@ -1,6 +1,6 @@
 # LinkedInBanner
 
-A 1584x396 personal profile banner that carries the Myridius identity behind an employee's own statement. Dark is the default; light exists for people whose profile photo is dark enough to disappear against `ink-800`.
+A 1584x396 personal profile banner that carries the Myridius identity behind an employee's own statement. Three variants: **statement object** is the default, **plain dark** drops the right panel when the words should stand alone, and **light** exists for people whose profile photo is dark enough to disappear against `ink-800`.
 
 ## What you provide
 
@@ -14,9 +14,21 @@ Write the statement in the first person, two lines, under about 28 characters a 
 
 Colour one phrase — `green-400` on the dark variant, `emerald-500` on the light — and only one. Two coloured phrases and neither reads.
 
+## The statement object
+
+The right 396px is a `surface-050` panel holding the same statement a second time — lettered into an arrow instead of set as a line. Saying it twice, once as language and once as a shape, is the whole idea: the line becomes an object you can recognise before you have read it.
+
+The arrow is the right shape for Myridius because `→` is the brand's only glyph — it opens every ValueCard line and closes every large button — and pointing it up makes it mean what the copy means. It is drawn as a thin `emerald-500` outline at 45% and filled with the statement in `label`-weight capitals, `ink-600` throughout except the phrase already coloured in the headline, which is `emerald-500` in both places.
+
+Each line is stretched or condensed to exactly the width the silhouette allows at that height, which is why `GENIUS` is wide and `ENGAGE` / `MENT` are narrow. Words break mid-word where the shape demands it; that is the hand-lettered convention, not a mistake. A 1px `emerald-500` frame at 32% sits inset in the panel and holds the object like a plate.
+
+To re-letter it for a new statement, keep three rules: no line may be wider than the silhouette at its own cap line, the widest line lands at the arrowhead's base, and the shaft lines all share one width.
+
+Note that the panel sits outside LinkedIn's mobile crop, so on a phone the object is gone and only the headline survives. That is the accepted trade — the same one the reference banner makes.
+
 ## Layout
 
-The canvas is fixed at 1584x396. Content sits at `space-10` from the left and top edges; the logo is 196px wide at the top-left, and the copy block starts at x=470 so it clears the avatar.
+The canvas is fixed at 1584x396. Content sits at `space-10` from the left and top edges; the logo is 196px wide at the top-left. In the object variant the copy block starts at x=430 and runs 700px wide so it clears both the avatar and the panel; in the other two it starts at x=470 and the headline goes up a step to `banner` size.
 
 ## Safe zones
 
